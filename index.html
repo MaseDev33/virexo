@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Virexo — Technology, built differently.</title>
+  <meta name="description" content="Virexo is an independent technology brand building useful software, services, and tools." />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Virexo" />
+  <meta property="og:description" content="Technology, built differently. Independent software and services from Virexo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://virexo.is-a.dev/" />
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Virexo</a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-nav-toggle" aria-controls="mobile-nav" aria-expanded="false">Menu</button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" hidden aria-label="Mobile">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-full">
+      <div class="container">
+        <h1>Technology, built differently.</h1>
+        <p class="lede">Virexo is an independent technology brand focused on building useful software, services, and tools with a practical, engineering-first approach.</p>
+        <p class="hero-actions">
+          <a class="btn primary" href="#about">Explore Virexo</a>
+          <a class="btn secondary" href="mailto:contact@virexo.is-a.dev">Contact us</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="container section about-virexo">
+      <h2>About Virexo</h2>
+      <p>Virexo is a technology brand focused on creating software and digital services. It serves as a parent brand under which different technologies and products can be developed over time, prioritizing practical solutions and readability.</p>
+    </section>
+
+    <section class="container section what-we-build">
+      <h2>What we build</h2>
+      <p class="muted">Areas we work in or explore; not a listing of released products.</p>
+      <ul class="grid">
+        <li>Artificial Intelligence</li>
+        <li>Cloud Computing</li>
+        <li>Developer Tools</li>
+        <li>Networking</li>
+        <li>Servers &amp; Infrastructure</li>
+        <li>Web Technologies</li>
+      </ul>
+    </section>
+
+    <section class="container section veyra">
+      <h2>Veyra</h2>
+      <p>Veyra is Virexo's AI initiative — a set of efforts to build useful, accessible AI technology as part of the broader Virexo ecosystem.</p>
+    </section>
+
+    <section class="container section philosophy">
+      <h2>Philosophy</h2>
+      <ul>
+        <li>Build useful things.</li>
+        <li>Keep technology accessible.</li>
+        <li>Prefer simple solutions.</li>
+        <li>Experiment with new ideas.</li>
+        <li>Focus on practical software.</li>
+      </ul>
+    </section>
+
+    <section class="container section company">
+      <h2>About / Company</h2>
+      <p>Virexo is an independent software and technology project. This site represents the brand and its public-facing information.</p>
+    </section>
+
+    <section id="contact" class="container section contact">
+      <h2>Contact</h2>
+      <p>For inquiries, email <a href="mailto:contact@virexo.is-a.dev">contact@virexo.is-a.dev</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Virexo</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="mailto:contact@virexo.is-a.dev">Email</a></li>
+        </ul>
+      </nav>
+      <p class="domain">virexo.is-a.dev</p>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var btn = document.querySelector('.mobile-nav-toggle');
+      var nav = document.getElementById('mobile-nav');
+      btn.addEventListener('click', function(){
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        if (nav.hasAttribute('hidden')) {
+          nav.removeAttribute('hidden');
+        } else {
+          nav.setAttribute('hidden', '');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

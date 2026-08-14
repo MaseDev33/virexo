@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Virexo</title>
+  <meta name="description" content="About Virexo — an independent technology brand focused on building useful software and services." />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Virexo</a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about.html" aria-current="page">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-nav-toggle" aria-controls="mobile-nav" aria-expanded="false">Menu</button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" hidden aria-label="Mobile">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>About Virexo</h1>
+    <p>Virexo is an independent technology brand focused on creating software and digital services. It acts as a parent brand for projects and technologies developed over time. The aim is clarity, practicality, and technical craftsmanship rather than marketing gloss.</p>
+
+    <h2>Areas of focus</h2>
+    <ul>
+      <li>Artificial Intelligence and applied research</li>
+      <li>Cloud and infrastructure tooling</li>
+      <li>Developer tools and libraries</li>
+      <li>Web and networking technologies</li>
+    </ul>
+
+    <p>For contact, email <a href="mailto:contact@virexo.is-a.dev">contact@virexo.is-a.dev</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Virexo</p>
+      <p class="domain">virexo.is-a.dev</p>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var btn = document.querySelector('.mobile-nav-toggle');
+      var nav = document.getElementById('mobile-nav');
+      btn.addEventListener('click', function(){
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        if (nav.hasAttribute('hidden')) {
+          nav.removeAttribute('hidden');
+        } else {
+          nav.setAttribute('hidden', '');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
